@@ -14,8 +14,8 @@ const CHANNELS = [
   },
   {
     label: "LinkedIn",
-    value: "in/seif-arafa-086744290",
-    href: "https://www.linkedin.com/in/seif-arafa-086744290",
+    value: "in/seif-ali-086744290",
+    href: "https://www.linkedin.com/in/seif-ali-086744290",
     external: true,
   },
   {
