@@ -9,7 +9,7 @@ const SPEC_ROWS = [
   { key: "Degree", value: "BCompSci — AI & Big Data, UOW" },
   { key: "Focus", value: "Grounded AI · RAG · full-stack systems" },
   { key: "Languages", value: "English (fluent) · Arabic (native)" },
-  { key: "Currently", value: "Capstone: NLP × program analysis" },
+  { key: "Currently", value: "Capstone: release-note verification" },
 ];
 
 const containerVariants = {

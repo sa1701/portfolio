@@ -98,7 +98,7 @@ export default function Education() {
                 2023, then transferred to the main Wollongong campus in
                 February 2025 to finish in Australia. Coursework spans big data mining,
                 generative AI, software methodologies, cybersecurity, and a
-                year-long capstone combining NLP with program analysis.
+                year-long capstone that checks release notes against the code changes they claim to describe.
               </p>
 
               {/* Campus ledger */}
