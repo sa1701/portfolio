@@ -17,7 +17,6 @@ const MANIFEST: SkillRow[] = [
       "RAG",
       "LangChain",
       "FAISS",
-      "Transformers",
       "Multimodal LLMs",
       "Ollama",
       "scikit-learn",
