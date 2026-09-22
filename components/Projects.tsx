@@ -46,11 +46,12 @@ const MAIN: IndexProject[] = [
   {
     title: "ZynTrace",
     designation: "Software update tracing — capstone",
-    domain: "NLP × Sec",
+    domain: "Program Analysis",
     blurb:
-      "Diffs code changes against release notes to surface silently-patched vulnerabilities and cloned defects that update descriptions never mention.",
-    metric: "Program analysis × transformer NLP",
-    tech: ["Python", "NLP", "Program Analysis", "Transformers"],
+      "Scores a release note against the commit it claims to describe: is every statement backed by changed code, and is every meaningful change left unmentioned. Deterministic, no trained model, runs offline.",
+    metric: "76-case corpus · precision 1.00 · F1 0.84",
+    tech: ["Python", "FastAPI", "SQLite", "Docker", "pytest"],
+    liveUrl: "https://zyntrace.onrender.com",
   },
   {
     title: "Command Center",
