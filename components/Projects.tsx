@@ -49,7 +49,7 @@ const MAIN: IndexProject[] = [
     domain: "Program Analysis",
     blurb:
       "Scores a release note against the commit it claims to describe: is every statement backed by changed code, and is every meaningful change left unmentioned. Deterministic, no trained model, runs offline.",
-    metric: "76-case corpus · precision 1.00 · F1 0.84",
+    metric: "76-case corpus · precision 0.97 · F1 0.83",
     tech: ["Python", "FastAPI", "SQLite", "Docker", "pytest"],
     liveUrl: "https://zyntrace.onrender.com",
   },
