@@ -5,7 +5,6 @@ import { motion, useInView } from "framer-motion";
 
 const SPEC_ROWS = [
   { key: "Location", value: "Abu Dhabi, UAE" },
-  { key: "Status", value: "Final year · graduating Dec 2026" },
   { key: "Degree", value: "BCompSci — AI & Big Data, UOW" },
   { key: "Focus", value: "Grounded AI · RAG · full-stack systems" },
   { key: "Languages", value: "English (fluent) · Arabic (native)" },

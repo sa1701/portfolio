@@ -71,9 +71,9 @@ export default function Education() {
             aria-label="Degree details"
           >
             <div className="md:col-span-3">
-              <p className="font-mono text-sm text-ink">Sep 2023 — Dec 2026</p>
+              <p className="font-mono text-sm text-ink">Sep 2023 — present</p>
               <p className="spec-label mt-1.5 !text-ok">
-                In progress · graduating Dec 2026
+                In progress
               </p>
               <p className="spec-label mt-4">
                 UAC 754100
