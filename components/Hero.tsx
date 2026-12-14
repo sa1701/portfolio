@@ -41,9 +41,9 @@ export default function Hero() {
           Doc. SA-2026 / Rev 07
         </span>
         <span className="spec-label absolute top-20 right-6 lg:right-10 text-right">
-          Sydney, AU
+          Abu Dhabi, UAE
           <br />
-          33.87°S — 151.21°E
+          24.45°N, 54.38°E
         </span>
         <span className="spec-label absolute bottom-24 left-6 lg:left-10">
           Sheet 01 / 06
@@ -69,7 +69,7 @@ export default function Hero() {
         >
           <span className="status-dot w-1.5 h-1.5 rounded-full bg-ok" aria-hidden="true" />
           <span className="spec-label !text-ink/80">
-            Open to 2027 graduate roles &amp; internships — Sydney
+            Open to 2027 graduate roles &amp; internships in the UAE
           </span>
         </motion.div>
 

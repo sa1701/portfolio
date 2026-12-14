@@ -90,7 +90,7 @@ export default function Contact() {
             variants={itemVariants}
             className="font-display text-[clamp(1.6rem,4vw,3rem)] leading-tight text-ink/90 max-w-3xl"
           >
-            Hiring for 2027 graduate roles or internships in Sydney?{" "}
+            Hiring for 2027 graduate roles or internships in the UAE?{" "}
             <em className="italic text-signal">Let&apos;s talk.</em>
           </motion.p>
 
@@ -168,7 +168,7 @@ export default function Contact() {
               Designed &amp; built by Seif Ali — {new Date().getFullYear()}
             </p>
             <p className="spec-label">
-              Sydney, AU · 33.87°S — 151.21°E · End of document
+              Abu Dhabi, UAE · 24.45°N, 54.38°E · End of document
             </p>
           </motion.footer>
         </motion.div>
