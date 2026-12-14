@@ -3,7 +3,7 @@ import { ImageResponse } from "next/og";
 export const runtime = "edge";
 
 export const alt =
-  "Seif Ali — AI & Big Data engineer, Sydney. Builds AI systems that run where the data lives.";
+  "Seif Ali — AI & Big Data engineer, Abu Dhabi. Builds AI systems that run where the data lives.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 

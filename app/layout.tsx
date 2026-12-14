@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     "University of Wollongong",
     "Portfolio",
     "Software Engineer",
-    "Sydney",
+    "Abu Dhabi",
   ],
   authors: [{ name: "Seif Ali" }],
   openGraph: {
